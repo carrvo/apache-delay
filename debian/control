@@ -11,5 +11,6 @@ Vcs-Git: https://github.com/carrvo/apache-delay
 Package: apache-delay
 Architecture: all
 Depends: ${misc:Depends}, apache2
+Replaces: apache2
 Homepage: https://github.com/carrvo/apache-delay
 Description: Delays apache2 startup.
